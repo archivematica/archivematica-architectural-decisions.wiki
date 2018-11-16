@@ -6,4 +6,5 @@ For reference:
 - http://rust-lang.github.io/rfcs/ - https://github.com/rust-lang/rfcs
 - https://github.com/yarnpkg/rfcs
 - https://wiki.php.net/rfc
+- https://github.com/wellcometrust/platform/tree/master/docs/rfcs
 - ...
